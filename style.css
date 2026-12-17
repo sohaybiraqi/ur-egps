@@ -1,0 +1,13 @@
+body {
+  font-family: 'Tahoma', sans-serif;
+  background-color: #FFF8F0;
+  color: #4A3F35;
+  text-align: center;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+h1 {
+  color: #C97B4A;
+  font-size: 28px;
+}
